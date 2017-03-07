@@ -1,5 +1,6 @@
-Download APK
+Download prebuilt APK
 -----
 
-Gear VR App: https://www.constructvr.io/gearvr/SJxMig2qe
+* Gear VR App: https://www.constructvr.io/gearvr/SJxMig2qe
+
 Thanks to ConstructVR!
